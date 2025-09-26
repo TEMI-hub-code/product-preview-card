@@ -127,7 +127,7 @@ p{
     .contents{
         display: grid;
         grid-template-columns: 1fr 1fr;
-        max-width: 600px;
+        max-width: 45rem;
         border-top-left-radius: 1rem;
     }
     
@@ -143,3 +143,4 @@ p{
     }
     
 }
+
