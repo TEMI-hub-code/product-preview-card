@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/** Reset**/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --clr-background: hsl(349, 79%, 95%);
+    --clr-primary: hsl(158, 36%, 37%);
+    --clr-primary-dark: hsl(158, 42%, 18%);
+    --clr-dark-100: hsl(212, 21%, 14%);
+    --clr-dark-70: hsl(228, 12%, 48%);
+    --clr-light-90: hsl(30, 38%, 92%);
+    --clr-light-100: hsl(0, 0%, 100%);
+}
+
+/** General styling**/
+body{
+    background-color: var(--clr-background);
+    padding: 1rem;
+}
+
+header img{
+    width: 100%;
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+}
+
+.wrapper{
+        display: grid;
+        place-items: center;
+        height: 100vh;
+}
+
+.contents{
+    background-color: var(--clr-light-100);
+    width: 100%;
+    border-radius: 1rem;
+}
+
+section{
+    padding: 2rem;
+}
+
+button{
+    background-color: var(--clr-primary);
+    color: var(--clr-light-100);
+    padding: 1.25rem;
+    border-radius: .75rem;
+    width: 100%;
+    font-size: clamp(1.25rem, .5vw + .25rem, 2rem);
+    font-family: system-ui;
+}
+
+button:hover{
+    background-color: var(--clr-primary-dark);
+    cursor: pointer;
+}
+
+.icon{
+    height: 1.5rem;
+    width: 1.5rem;
+}
+
+.hidden-description{
+    display: none;
+}
+
+/** Styling and Typography**/
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif, sans-serif;
+    color: var(--clr-dark-70);
+    font-weight: 600;
+    font-size: clamp(1.25rem, .5vw + .25rem, 3rem);
+}
+
+.perfume-head-text{
+    text-transform: uppercase;
+    letter-spacing: .5rem;
+    margin-bottom: 1.25rem;
+}
+
+h1{
+    font-family: fraunces;
+    color: var(--clr-dark-100);
+    margin-bottom: 1.25rem;
+    font-size: clamp(2.5rem, 1vw + .25rem, 4.5rem);
+    line-height: 2.25rem;
+}
+
+p{
+    line-height: 1.85rem;
+}
+
+.current-price{
+    font-size:  clamp(2.5rem, 1vw + .25rem, 3.5rem);
+    font-family: fraunces;
+    color: var(--clr-primary);
+    font-weight: 800;
+}
+
+.flex-group{
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+/** Layout**/
+@media screen and (max-width:600px) {
+    .desktop-img{
+        display: none;
+    }
+} 
+    
+
+@media screen and (min-width:600px) {
+    .wrapper{
+        display: grid;
+        place-items: center;
+        height: 100vh;
+    }
+
+    .contents{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        max-width: 600px;
+        border-top-left-radius: 1rem;
+    }
+    
+    header img{
+        border-radius: 0;
+        height: 100%;
+        border-top-left-radius: 1rem;
+        border-bottom-left-radius: 1rem;
+    }
+
+    .mobile-img{
+        display: none;
+    }
+    
+}
